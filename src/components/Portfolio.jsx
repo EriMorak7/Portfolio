@@ -6,6 +6,54 @@ export default function Portfolio({ activeSection, setActiveSection }) {
   const [filter, setFilter] = useState('all');
 
   const projects = [
+    {
+      title: 'HeartSavers Africa',
+      category: 'web',
+      image: '/img/portfolio/heartsavers-africa.png',
+      link: 'https://heartsaversafrica.org/'
+    },
+    {
+      title: 'The Healing and Growth Journal',
+      category: 'web',
+      image: '/img/portfolio/healing-growth-journal.png',
+      link: 'https://healingandgrowthjournal.netlify.app/'
+    },
+    {
+      title: 'J-Care Charity Foundation',
+      category: 'web',
+      image: '/img/portfolio/j-care.png',
+      link: 'https://j-care.netlify.app/'
+    },
+    {
+      title: 'Love Life HQ',
+      category: 'app',
+      image: '/img/portfolio/love-life-hq.png',
+      link: 'https://mylovehq.netlify.app/'
+    },
+    {
+      title: 'Master & Ceremony',
+      category: 'web',
+      image: '/img/portfolio/master-ceremony.png',
+      link: 'https://malomomc.netlify.app/'
+    },
+    {
+      title: "Tega's World Fashion",
+      category: 'web',
+      image: '/img/portfolio/tegas-world.png',
+      link: 'https://tegasworldsimple.netlify.app/'
+    },
+    {
+      title: 'Christ Heritage Tabernacle Ministries',
+      category: 'web',
+      image: '/img/portfolio/christ-heritage.png',
+      link: 'https://christheritagetabernacleministries.netlify.app/'
+    },
+    {
+      title: 'Vantage Publishers',
+      category: 'web',
+      image: '/img/portfolio/vantage-publishers.png',
+      link: 'https://vantagepublishing.netlify.app/'
+    },
     { 
       title: 'Tractor ecommerce website', 
       category: 'web', 

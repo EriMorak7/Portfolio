@@ -21,10 +21,10 @@ export default function Resume({ activeSection, setActiveSection }) {
               <h3 className="resume-heading">Summary</h3>
               <div className="resume-item">
                 <h4>Morakinyo Erioluwa</h4>
-                <p>Dedicated Frontend Developer and B.Sc. Computer Science graduate with First Class Honours. Passionate about building responsive user interfaces and exploring the intersection of Machine Learning and Cloud Security.</p>
+                <p>Computer Science graduate with First Class Honours (GPA 4.54/5.00) whose final-year research project built a real-time American Sign Language alphabet recognition system using a fine-tuned MobileNetV2 CNN. Interested in efficient, explainable machine learning for low-resource devices and the systems that run it. Currently Chief Technology Officer at HeartSavers Africa and a volunteer Web Developer, with hands-on experience in Python, JavaScript, React and Django.</p>
                 <ul>
-                  <li>Nigeria</li>
-                  <li>+(234)8100398302</li>
+                  <li>Ibadan, Nigeria</li>
+                  <li>+234 810 039 8302</li>
                   <li>erimorakinyo7@gmail.com</li>
                 </ul>
               </div>
@@ -32,60 +32,90 @@ export default function Resume({ activeSection, setActiveSection }) {
               <h3 className="resume-heading">Education</h3>
               <div className="resume-item">
                 <h4>B.Sc. Computer Science – First Class Honours</h4>
-                <p className="resume-date"><i className="bi bi-calendar"></i> 2022 - 2025</p>
+                <p className="resume-date"><i className="bi bi-calendar"></i> February 2022 – August 2025</p>
                 <p className="resume-location">Koladaisi University, Ibadan, Nigeria</p>
-                <p>GPA: 4.54/5.00. Leading private university in Nigeria.</p>
+                <p>GPA: 4.54/5.00</p>
                 <ul>
-                  <li>Final Year Project Grade: 89/100 ("Sign Language to Text Conversion using CNN")</li>
-                  <li>Awarded Merit-Based Scholarship (25% tuition coverage)</li>
-                  <li>Coursework: Computer Networks, Data Structures & Algorithms, DBMS</li>
-                  <li>Public Relations & Academic Officer for NACOS</li>
+                  <li>Final Year Project Grade: 89/100 — ‘Converting Hand Gestures to Text Using Convolutional Neural Networks’</li>
+                  <li>Awarded a Merit-Based Scholarship covering 25% of tuition fees</li>
+                  <li>Relevant Coursework: Artificial Intelligence, Mathematics, Statistics, Operating Systems, Computer Networks, Data Structures &amp; Algorithms, Database Management Systems</li>
+                  <li>Served as Public Relations Officer and Academic Officer for the Nigerian Association of Computing Students (NACOS)</li>
                 </ul>
               </div>
 
               <div className="resume-item">
                 <h4>Secondary Education (WAEC)</h4>
-                <p className="resume-date"><i className="bi bi-calendar"></i> 2015 - 2021</p>
+                <p className="resume-date"><i className="bi bi-calendar"></i> September 2015 – June 2021</p>
                 <p className="resume-location">Seed of Life College</p>
-                <p>Result: 1 A, 5 Bs, 3 Cs</p>
+                <p>WAEC Result: 1 A, 5 Bs, 3 Cs</p>
                 <ul>
-                  <li>Elected Health Prefect, responsible for student well-being and first-response care</li>
+                  <li>Elected Health Prefect; responsible for student well-being and first-response care</li>
+                </ul>
+              </div>
+
+              <h3 className="resume-heading">Leadership Experience</h3>
+              <div className="resume-item">
+                <h4>Academic Officer – NACOS</h4>
+                <p className="resume-date"><i className="bi bi-calendar"></i> October 2024 – June 2025</p>
+                <p className="resume-location">NACOS – Koladaisi University Chapter</p>
+                <ul>
+                  <li>Organised technical workshops, managed member communications, and supported the executive committee.</li>
+                  <li>Organised a coding competition and an inter-university debate during NACOS Week.</li>
+                </ul>
+              </div>
+              <div className="resume-item">
+                <h4>Public Relations Officer – NACOS</h4>
+                <p className="resume-date"><i className="bi bi-calendar"></i> October 2022 – June 2023</p>
+                <p className="resume-location">NACOS – Koladaisi University Chapter</p>
+                <ul>
+                  <li>Elected officer responsible for managing communications and public engagement for a chapter of 150+ members; acted as primary liaison between the association, students, and faculty.</li>
+                  <li>Executed a digital engagement strategy across social media platforms that increased event participation during NACOS Week and grew the chapter’s online following.</li>
+                </ul>
+              </div>
+              <div className="resume-item">
+                <h4>Health Prefect</h4>
+                <p className="resume-date"><i className="bi bi-calendar"></i> September 2020 – June 2021</p>
+                <p className="resume-location">Seed of Life College</p>
+                <ul>
+                  <li>Elected by the school to oversee the health and safety of the student body.</li>
                 </ul>
               </div>
             </div>
 
             {/* Right Column */}
             <div className="resume-col">
-              <h3 className="resume-heading">Work & Research Experience</h3>
+              <h3 className="resume-heading">Work &amp; Research Experience</h3>
               <div className="resume-item">
-                <h4>Sign Language to Text Conversion using CNN</h4>
-                <p className="resume-date"><i className="bi bi-calendar"></i> Academic Research Project, Final Year Thesis</p>
-                <p>Developed a desktop application using a Convolutional Neural Network (CNN) to classify sign language gestures in real-time using OpenCV and Python.</p>
+                <h4>Chief Technology Officer (CTO)</h4>
+                <p className="resume-date"><i className="bi bi-calendar"></i> June 2026 – Present</p>
+                <p className="resume-location">HeartSavers Africa</p>
                 <ul>
-                  <li><strong>Model Development:</strong> Trained on a 50,000+ Kaggle dataset with data augmentation and a 70/15/15 split.</li>
-                  <li><strong>Analysis:</strong> Evaluated learning curves and per-class F1-scores to achieve 99% test accuracy and address potential overfitting.</li>
-                  <li><strong>GUI Development:</strong> Created a functional desktop interface for real-time video capture and gesture prediction.</li>
-                  <li><strong>Optimization:</strong> Delivered a full application suite under resource constraints, demonstrating systematic problem-solving and full-lifecycle development.</li>
+                  <li>Lead the organization’s technology strategy, oversee the development and maintenance of multiple websites, and coordinate technical projects with volunteers and external partners.</li>
+                  <li>Designed, developed, and maintain the official website for HeartSavers Africa, ensuring performance, security, and accessibility.</li>
+                  <li>Collaborate with leadership to implement technology solutions supporting community outreach, CPR training, and educational initiatives.</li>
                 </ul>
               </div>
 
-              <h3 className="resume-heading">Leadership Roles</h3>
               <div className="resume-item">
-                <h4>Academic Officer – NACOS</h4>
-                <p className="resume-date"><i className="bi bi-calendar"></i> 2024 - 2025</p>
-                <p className="resume-location">Koladaisi University, Ibadan</p>
+                <h4>Web Developer (Volunteer)</h4>
+                <p className="resume-date"><i className="bi bi-calendar"></i> May 2026 – Nov 2026</p>
+                <p className="resume-location">Africa of Our Dream Education Initiative (AODIAfrica)</p>
                 <ul>
-                  <li>Organized coding competitions and inter-university debates during NACOS week.</li>
-                  <li>Managed technical workshops and communications for the executive committee.</li>
+                  <li>Developed and maintained the organisation’s website to support its educational outreach mission across Africa.</li>
+                  <li>Collaborated with the team to improve user experience and ensure the site effectively communicated the initiative’s programmes and impact.</li>
                 </ul>
               </div>
+
               <div className="resume-item">
-                <h4>Public Relations Officer – NACOS</h4>
-                <p className="resume-date"><i className="bi bi-calendar"></i> 2022 - 2023</p>
-                <p className="resume-location">Koladaisi University, Ibadan</p>
+                <h4>Final Year Research Project – Converting Hand Gestures to Text Using CNNs</h4>
+                <p className="resume-date"><i className="bi bi-calendar"></i> October 2024 – August 2025</p>
+                <p className="resume-location">Koladaisi University (Assistive Technology)</p>
                 <ul>
-                  <li>Managed communications for 150+ members and increased digital engagement via social media strategy.</li>
-                  <li>Liaised between students, faculty, and the university association.</li>
+                  <li>Led end-to-end development of a real-time system that converts American Sign Language alphabet gestures (28 classes: A–Z, Space, Nothing) into text; owned the full pipeline from data preparation and model training to evaluation and a live webcam recognition application.</li>
+                  <li><strong>Model Development:</strong> Fine-tuned a MobileNetV2 CNN (ImageNet weights, last 100 layers unfrozen, 2.59M parameters) in TensorFlow/Keras on the Kaggle ASL Alphabet dataset (up to 2,100 images per class, 80/20 train/validation split); applied rotation, flip, brightness and contrast augmentation, dropout, and learning-rate scheduling with early stopping.</li>
+                  <li><strong>Analysis:</strong> Evaluated with accuracy, top-5 accuracy, per-class precision/recall/F1 and a confusion matrix, reaching 99.99% training and 100% validation accuracy.</li>
+                  <li><strong>Application Development:</strong> Built a desktop application using OpenCV and MediaPipe hand tracking for real-time video capture, classification and text output, with under 30 ms average inference per frame and over 30 FPS on CPU.</li>
+                  <li>Delivered a technical thesis under significant resource constraints, taking the project from concept to a working demonstration.</li>
                 </ul>
               </div>
             </div>
@@ -93,24 +123,31 @@ export default function Resume({ activeSection, setActiveSection }) {
 
           {/* Professional Skills */}
           <div className="pro-skills-section">
-            <h3 className="resume-heading">Additional Skills & Activities</h3>
+            <h3 className="resume-heading">Skills &amp; Additional Information</h3>
             <div className="skills-list">
               <div className="skill-category">
-                <strong>Programming:</strong> Python, JavaScript, HTML, CSS
+                <strong>Languages:</strong> English (Fluent), Yoruba (Native)
               </div>
               <div className="skill-category">
-                <strong>Web Development:</strong> React, Bootstrap 5, Tailwind CSS, Node.js, Django
+                <strong>Programming:</strong> Python (TensorFlow/Keras, scikit-learn, NumPy, pandas, Matplotlib, Seaborn), JavaScript
               </div>
               <div className="skill-category">
-                <strong>Machine Learning & Tools:</strong> CNN, OpenCV, Data Augmentation, Git, Linux
+                <strong>Machine Learning &amp; Computer Vision:</strong> Convolutional Neural Networks, transfer learning, data augmentation, model evaluation, OpenCV, MediaPipe
               </div>
               <div className="skill-category">
-                <strong>Professional Interests:</strong> Cloud Security Architecture, Vulnerability Assessment, Identity & Access Management (IAM), Encryption Protocols
+                <strong>Web Development:</strong> HTML, CSS, Bootstrap, React
               </div>
               <div className="skill-category">
-                <p style={{ marginTop: '10px', fontSize: '0.9rem', color: '#ccc' }}>
-                  <em>Currently self-studying for CompTIA Security+, with long-term plans for AWS Certified Security, Microsoft Azure Security Engineer, and Google Professional Cloud Security Engineer certifications.</em>
-                </p>
+                <strong>Frameworks:</strong> Django
+              </div>
+              <div className="skill-category">
+                <strong>Tools &amp; Platforms:</strong> Git, GitHub, VS Code, Linux
+              </div>
+              <div className="skill-category">
+                <strong>Online Training:</strong> Coursera, Udemy, freeCodeCamp (self-directed learning in web development and programming)
+              </div>
+              <div className="skill-category">
+                <strong>Interests:</strong> Artificial Intelligence, Machine Learning, MLOps, DevOps
               </div>
             </div>
           </div>
